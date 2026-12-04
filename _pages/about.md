@@ -18,6 +18,7 @@ redirect_from:
       <p class="hero-summary">I am a Ph.D. student at the University of Louisville, advised by <a class="inline-link" href="https://liuzey.com/" target="_blank" rel="noopener noreferrer">Prof. Zeyan Liu</a>. My research interests lie in machine learning and AI security.</p>
       <div class="hero-actions"><a class="button-primary" href="#-publications">Explore publications <span aria-hidden="true">↓</span></a><a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a></div>
       <div class="social-links" aria-label="Research profiles">
+        <a class="external" href="/files/HanyuPei_CV.pdf" target="_blank" rel="noopener noreferrer">CV</a>
         <a class="external" href="https://scholar.google.com/citations?user=gDhwiFYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
         <a class="external" href="https://github.com/HanyuPei22" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a class="external" href="https://orcid.org/0009-0004-9604-7280" target="_blank" rel="noopener noreferrer">ORCID</a>
@@ -34,7 +35,8 @@ redirect_from:
   </section>
 </div>
 <section class="section section-news" id="-news" aria-labelledby="news-heading">
-  <div class="container section-grid"><div class="section-heading"><p class="eyebrow">02 / UPDATES</p><h2 id="news-heading">News.</h2></div><ul class="news-list"><li class="news-item"><time datetime="2026-04">Apr 2026</time><p><a class="inline-link" href="https://doi.org/10.1109/TRPMS.2026.3689359" target="_blank" rel="noopener noreferrer">A Survey on Medical Image Compression: From Traditional to Learning-Based Approaches</a> is published online in IEEE Transactions on Radiation and Plasma Medical Sciences!</p></li>
+  <div class="container section-grid"><div class="section-heading"><p class="eyebrow">02 / UPDATES</p><h2 id="news-heading">News.</h2></div><ul class="news-list"><li class="news-item"><time datetime="2026-12">Dec 2026</time><p>Two new preprints on LLM unlearning are on arXiv: <a class="inline-link" href="https://arxiv.org/abs/2612.00534" target="_blank" rel="noopener noreferrer">WADE</a> and <a class="inline-link" href="https://arxiv.org/abs/2612.00536" target="_blank" rel="noopener noreferrer">Nonmember-Law Matching</a>!<span class="news-detail">WADE erases knowledge with a closed-form, Wasserstein-aligned weight edit; Nonmember-Law Matching makes unlearned examples look like data the model never saw, so membership inference can no longer spot them.</span></p></li>
+<li class="news-item"><time datetime="2026-04">Apr 2026</time><p><a class="inline-link" href="https://doi.org/10.1109/TRPMS.2026.3689359" target="_blank" rel="noopener noreferrer">A Survey on Medical Image Compression: From Traditional to Learning-Based Approaches</a> is published online in IEEE Transactions on Radiation and Plasma Medical Sciences!</p></li>
 <li class="news-item"><time datetime="2026-02">Feb 2026</time><p>My first paper as first author since starting my Ph.D., <a class="inline-link" href="https://arxiv.org/abs/2605.16227" target="_blank" rel="noopener noreferrer">LymphNode</a>, has been accepted to <strong>DSN 2026</strong>!<span class="news-detail">We propose a plug-and-play access-control module to enhance the security of deep neural networks (DNNs).</span></p></li>
 <li class="news-item"><time datetime="2026-01">Jan 2026</time><p><a class="inline-link" href="https://doi.org/10.1109/TRPMS.2026.3656325" target="_blank" rel="noopener noreferrer">COLI: A Hierarchical Efficient Compressor for Large Images</a> is published online in IEEE Transactions on Radiation and Plasma Medical Sciences!</p></li>
 <li class="news-item"><time datetime="2025-09">Sep 2025</time><p>I joined Prof. Zeyan Liu's team at the University of Louisville.</p></li>
@@ -43,8 +45,28 @@ redirect_from:
 <div class="container">
   <section class="section section-grid" id="-publications" aria-labelledby="publications-heading">
     <div class="section-heading"><p class="eyebrow">03 / RESEARCH</p><h2 id="publications-heading">Publications.</h2><p class="section-description">Papers, preprints, and the questions behind them.</p><a class="text-link external inline-link" href="https://scholar.google.com/citations?user=gDhwiFYAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">View on Google Scholar</a></div>
-    <div class="publications-content"><div class="publication-topline"><div class="publication-filters" role="group" aria-label="Filter publications" hidden><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="reviewed" aria-pressed="false">Peer-reviewed</button><button type="button" data-filter="preprint" aria-pressed="false">Preprints</button></div><span class="paper-count" role="status" aria-live="polite">7 papers</span></div><ol class="paper-list"><li class="paper" data-kind="preprint">
+    <div class="publications-content"><div class="publication-topline"><div class="publication-filters" role="group" aria-label="Filter publications" hidden><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="reviewed" aria-pressed="false">Peer-reviewed</button><button type="button" data-filter="preprint" aria-pressed="false">Preprints</button></div><span class="paper-count" role="status" aria-live="polite">9 papers</span></div><ol class="paper-list"><li class="paper" data-kind="preprint">
     <span class="paper-number" aria-hidden="true">01</span>
+    <article>
+      <div class="paper-meta">2026<span aria-hidden="true">/</span>Preprint</div>
+      <h3><a href="https://arxiv.org/abs/2612.00536" target="_blank" rel="noopener noreferrer">Nonmember-Law Matching for Suppressing Unlearning Signatures</a></h3>
+      <p class="paper-authors"><strong>Hanyu Pei</strong>, Shang Liu, Yufei Xia, Zeyan Liu</p>
+      <p class="paper-venue">arXiv preprint arXiv:2612.00536, 2026</p>
+      <div class="paper-links"><a class="external" href="https://arxiv.org/abs/2612.00536" target="_blank" rel="noopener noreferrer">Paper</a></div>
+    </article>
+  </li>
+<li class="paper" data-kind="preprint">
+    <span class="paper-number" aria-hidden="true">02</span>
+    <article>
+      <div class="paper-meta">2026<span aria-hidden="true">/</span>Preprint</div>
+      <h3><a href="https://arxiv.org/abs/2612.00534" target="_blank" rel="noopener noreferrer">WADE: Wasserstein Distributional Alignment for Knowledge Erasure in LLMs</a></h3>
+      <p class="paper-authors"><strong>Hanyu Pei</strong>, Shang Liu, Zeyan Liu</p>
+      <p class="paper-venue">arXiv preprint arXiv:2612.00534, 2026</p>
+      <div class="paper-links"><a class="external" href="https://arxiv.org/abs/2612.00534" target="_blank" rel="noopener noreferrer">Paper</a></div>
+    </article>
+  </li>
+<li class="paper" data-kind="preprint">
+    <span class="paper-number" aria-hidden="true">03</span>
     <article>
       <div class="paper-meta">2026<span aria-hidden="true">/</span>Preprint</div>
       <h3><a href="https://arxiv.org/abs/2609.27564" target="_blank" rel="noopener noreferrer">TNLearn: An Open Source Python Package for Task-based Neurons</a></h3>
@@ -54,7 +76,7 @@ redirect_from:
     </article>
   </li>
 <li class="paper" data-kind="reviewed">
-    <span class="paper-number" aria-hidden="true">02</span>
+    <span class="paper-number" aria-hidden="true">04</span>
     <article>
       <div class="paper-meta">2026<span aria-hidden="true">/</span>Peer-reviewed<span class="venue-tag">ICONIP 2026 · Accepted</span></div>
       <h3><a href="https://arxiv.org/abs/2608.21543" target="_blank" rel="noopener noreferrer">presto: Efficient, Training-free, and Open-world Object Placement via Imaginary Search</a></h3>
@@ -64,7 +86,7 @@ redirect_from:
     </article>
   </li>
 <li class="paper" data-kind="reviewed">
-    <span class="paper-number" aria-hidden="true">03</span>
+    <span class="paper-number" aria-hidden="true">05</span>
     <article>
       <div class="paper-meta">2026<span aria-hidden="true">/</span>Peer-reviewed<span class="venue-tag">DSN 2026</span></div>
       <h3><a href="https://arxiv.org/abs/2605.16227" target="_blank" rel="noopener noreferrer">LymphNode: A Plug-and-Play Access Control Method for Deep Neural Networks</a></h3>
@@ -74,7 +96,7 @@ redirect_from:
     </article>
   </li>
 <li class="paper" data-kind="reviewed">
-    <span class="paper-number" aria-hidden="true">04</span>
+    <span class="paper-number" aria-hidden="true">06</span>
     <article>
       <div class="paper-meta">2026<span aria-hidden="true">/</span>Peer-reviewed<span class="venue-tag">IEEE TRPMS</span></div>
       <h3><a href="https://doi.org/10.1109/TRPMS.2026.3689359" target="_blank" rel="noopener noreferrer">A Survey on Medical Image Compression: From Traditional to Learning-Based Approaches</a></h3>
@@ -84,7 +106,7 @@ redirect_from:
     </article>
   </li>
 <li class="paper" data-kind="preprint">
-    <span class="paper-number" aria-hidden="true">05</span>
+    <span class="paper-number" aria-hidden="true">07</span>
     <article>
       <div class="paper-meta">2026<span aria-hidden="true">/</span>Preprint</div>
       <h3><a href="https://arxiv.org/abs/2602.07107" target="_blank" rel="noopener noreferrer">ShallowJail: Steering Jailbreaks against Large Language Models</a></h3>
@@ -94,7 +116,7 @@ redirect_from:
     </article>
   </li>
 <li class="paper" data-kind="reviewed">
-    <span class="paper-number" aria-hidden="true">06</span>
+    <span class="paper-number" aria-hidden="true">08</span>
     <article>
       <div class="paper-meta">2026<span aria-hidden="true">/</span>Peer-reviewed<span class="venue-tag">IEEE TRPMS</span></div>
       <h3><a href="https://doi.org/10.1109/TRPMS.2026.3656325" target="_blank" rel="noopener noreferrer">COLI: A Hierarchical Efficient Compressor for Large Images</a></h3>
@@ -104,7 +126,7 @@ redirect_from:
     </article>
   </li>
 <li class="paper" data-kind="preprint">
-    <span class="paper-number" aria-hidden="true">07</span>
+    <span class="paper-number" aria-hidden="true">09</span>
     <article>
       <div class="paper-meta">2025<span aria-hidden="true">/</span>Preprint</div>
       <h3><a href="https://arxiv.org/abs/2506.15715" target="_blank" rel="noopener noreferrer">NeuronSeek: On Stability and Expressivity of Task-driven Neurons</a></h3>
@@ -125,7 +147,7 @@ redirect_from:
   <section class="section section-grid section-experience" id="-experience" aria-labelledby="experience-heading">
     <div class="section-heading"><p class="eyebrow">05 / EXPERIENCE</p><h2 id="experience-heading">Experience</h2></div>
     <div>
-      <article class="education-item"><div><h3>University of Louisville</h3><p>Research Assistant · Louisville, Kentucky</p></div><time>Aug 2025 — Present</time></article>
+      <article class="education-item"><div><h3>University of Louisville</h3><p>Research Assistant · Louisville, Kentucky</p><p class="experience-detail">LLM unlearning and privacy, model access control, and jailbreak attacks.</p></div><time>Aug 2025 — Present</time></article>
       <article class="education-item"><div><h3>City University of Hong Kong</h3><p>Research Assistant · Remote</p><p class="experience-detail">Developed symbolic regression methods for task-based neuron discovery.</p></div><time>Mar 2024 — Jun 2025</time></article>
       <article class="education-item"><div><h3>The Chinese University of Hong Kong</h3><p>Research Assistant · Hong Kong</p><p class="experience-detail">Applied statistical inference to medical image analysis.</p></div><time>Sep 2023 — Mar 2024</time></article>
       <article class="education-item" id="-internships"><div><h3>China UnionPay</h3><p>Data Analysis Intern · Wuhan, China</p></div><time>Jun 2021 — Sep 2021</time></article>
